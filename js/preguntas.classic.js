@@ -1,511 +1,603 @@
 // ═══════════════════════════════════════════════════════════════
-// 🃏 BANCO CLÁSICO — trivia 100% Argentina ("Dame la Main")
-// Categorías y preguntas nuevas desde cero. La selección de temática
-// vive en js/preguntas.js (selector) + js/theme.config.js.
+// 🃏 BANCO CLÁSICO — cultura general para jugar entre amigos ("Dame la Main")
+// Criterio: preguntas entretenidas, cortas y que alguien de la mesa pueda
+// saber; nada de fechas, próceres ni datos de manual. El valor marca la
+// dificultad: 200 la sabe cualquiera, 1000 hace pensar pero es conocida.
+// La selección de temática vive en js/preguntas.js + js/theme.config.js.
 // ═══════════════════════════════════════════════════════════════
 export const CATEGORY_POOL = [
-  "Geografía Argentina",
-  "Historia Argentina",
-  "Próceres y Patriotas",
-  "Fútbol Argentino",
-  "Maradona y Messi",
-  "Rock Nacional",
-  "Tango y Folklore",
-  "Comida y Bebida",
-  "Tele y Cine Argentino",
-  "Famosos Argentinos",
-  "Provincias y Ciudades",
-  "Naturaleza Argentina",
-  "Tradiciones y Costumbres",
-  "Ciencia y Premios Nobel",
-  "Lunfardo y Dichos",
-  "Símbolos Patrios",
+  "Pochoclos y Cine",
+  "Maratón de Series",
+  "Dibujitos",
+  "Disney y Pixar",
+  "Hits y Temazos",
+  "Completá la Letra",
+  "Fútbol para Todos",
+  "Deportes Varios",
+  "Comer y Tomar",
+  "Mundo Animal",
+  "Viajando por el Mundo",
+  "Juegos e Internet",
+  "Farándula",
+  "Argentinadas",
+  "Completá el Refrán",
+  "Marcas y Logos",
+  "Héroes y Villanos",
+  "Cuerpo Humano",
+  "Nostalgia 2000",
+  "Preguntas Tramposas",
+  "Historia sin Drama",
 ];
 
 // ═══════════════════════════════════════════════════════════════
-// 📝 BANCO DE PREGUNTAS (clásico — Argentina)
+// 📝 BANCO DE PREGUNTAS (clásico)
 // ═══════════════════════════════════════════════════════════════
 export const QUESTIONS = {
-  "Geografía Argentina": [
+  "Pochoclos y Cine": [
     {
       value: 200,
-      question: "¿Qué cordillera forma el límite natural con Chile?",
-      answer: "Los Andes",
+      question: "¿En qué película Jack y Rose se enamoran en un barco que se hunde?",
+      answer: "Titanic",
     },
     {
       value: 400,
-      question:
-        "¿Qué río ancho separa a la Argentina del Uruguay frente a Buenos Aires?",
-      answer: "El Río de la Plata",
+      question: "¿Qué actor hace de Jack Sparrow en 'Piratas del Caribe'?",
+      answer: "Johnny Depp",
     },
     {
       value: 600,
-      question:
-        "¿Cómo se llama la gran llanura fértil del centro del país, corazón agrícola?",
-      answer: "La Pampa (llanura pampeana)",
+      question: "En 'Náufrago', ¿cómo se llama la pelota que se hace amiga de Tom Hanks?",
+      answer: "Wilson",
     },
     {
       value: 800,
-      question: "¿Cuál es la provincia argentina más extensa en superficie?",
-      answer: "Buenos Aires",
+      question: "En 'Matrix', ¿de qué color es la pastilla que elige Neo?",
+      answer: "Roja",
     },
     {
       value: 1000,
-      question:
-        "¿Qué enorme salar, atracción turística, se extiende entre Jujuy y Salta?",
-      answer: "Las Salinas Grandes",
+      question: "¿Qué auto usan como máquina del tiempo en 'Volver al Futuro'?",
+      answer: "Un DeLorean",
     },
   ],
-  "Historia Argentina": [
+  "Maratón de Series": [
     {
       value: 200,
-      question: "¿En qué año fue la Revolución de Mayo?",
-      answer: "1810",
+      question: "¿En qué serie una banda de ladrones usa máscaras de Dalí?",
+      answer: "La Casa de Papel",
     },
     {
       value: 400,
-      question:
-        "¿Qué guerra enfrentó a la Argentina con el Reino Unido en 1982?",
-      answer: "La Guerra de Malvinas",
+      question: "En 'Breaking Bad', ¿de qué materia era profesor Walter White?",
+      answer: "Química",
     },
     {
       value: 600,
-      question:
-        "¿Qué primera dama impulsó la ley del voto femenino, sancionada en 1947?",
-      answer: "Eva Perón (Evita)",
+      question: "¿Cómo se llama la cafetería donde se juntan los de 'Friends'?",
+      answer: "Central Perk",
     },
     {
       value: 800,
-      question:
-        "¿Cómo se llamó la medida de fines de 2001 que limitó el retiro de dinero de los bancos?",
-      answer: "El corralito",
+      question: "En 'El Juego del Calamar', ¿a qué juegan con la muñeca gigante?",
+      answer: "Luz roja, luz verde",
     },
     {
       value: 1000,
-      question:
-        "¿Qué presidente fue derrocado en 1930, en el primer golpe militar del país?",
-      answer: "Hipólito Yrigoyen",
+      question: "¿Qué familia de 'Game of Thrones' tiene el lema 'Se acerca el invierno'?",
+      answer: "Los Stark",
     },
   ],
-  "Próceres y Patriotas": [
+  "Dibujitos": [
     {
       value: 200,
-      question:
-        "¿A qué prócer se recuerda cada 17 de agosto, aniversario de su muerte?",
-      answer: "José de San Martín",
+      question: "¿En qué fruta vive Bob Esponja?",
+      answer: "En una piña (ananá) debajo del mar",
     },
     {
       value: 400,
-      question:
-        "¿Qué militar salteño lideró la 'guerra gaucha' contra los realistas en el norte?",
-      answer: "Martín Miguel de Güemes",
+      question: "¿Qué instrumento toca Lisa Simpson?",
+      answer: "El saxofón",
     },
     {
       value: 600,
-      question:
-        "¿Quién fue el secretario de la Primera Junta y autor del 'Plan de Operaciones'?",
-      answer: "Mariano Moreno",
+      question: "¿Cuántas esferas del dragón hay que juntar en 'Dragon Ball'?",
+      answer: "7",
     },
     {
       value: 800,
-      question:
-        "¿Qué pensador escribió 'Bases', la obra que inspiró la Constitución de 1853?",
-      answer: "Juan Bautista Alberdi",
+      question: "¿Qué animal es Perry, la mascota de 'Phineas y Ferb'?",
+      answer: "Un ornitorrinco",
     },
     {
       value: 1000,
-      question:
-        "¿Qué general cordobés de las guerras civiles era apodado 'el Manco'?",
-      answer: "José María Paz",
+      question: "¿Cómo se llaman las tres Chicas Superpoderosas?",
+      answer: "Bombón, Burbuja y Bellota",
     },
   ],
-  "Fútbol Argentino": [
+  "Disney y Pixar": [
     {
       value: 200,
-      question: "¿Cómo se llama el clásico entre Boca y River?",
-      answer: "El Superclásico",
+      question: "¿Cómo se llama el pececito payaso al que su papá busca por todo el océano?",
+      answer: "Nemo",
     },
     {
       value: 400,
-      question: "¿Qué club es conocido como 'El Ciclón'?",
-      answer: "San Lorenzo",
+      question: "¿Cómo se llama el muñeco de nieve de 'Frozen'?",
+      answer: "Olaf",
     },
     {
       value: 600,
-      question: "¿Qué club platense tiene el apodo 'El Lobo'?",
-      answer: "Gimnasia y Esgrima La Plata",
+      question: "¿Qué quiere decir 'Hakuna Matata' en 'El Rey León'?",
+      answer: "Sin preocupaciones (no hay problema)",
     },
     {
       value: 800,
-      question:
-        "¿Qué club argentino es el máximo ganador de la Copa Libertadores, con 7 títulos?",
-      answer: "Independiente",
+      question: "¿Cómo se llama el nene dueño de Woody y Buzz en 'Toy Story'?",
+      answer: "Andy",
     },
     {
       value: 1000,
-      question:
-        "¿Qué equipo argentino ganó la Copa Intercontinental de 1968 ante el Manchester United?",
-      answer: "Estudiantes de La Plata",
+      question: "¿Cómo se llama la rata cocinera de 'Ratatouille'?",
+      answer: "Remy",
     },
   ],
-  "Maradona y Messi": [
+  "Hits y Temazos": [
     {
       value: 200,
-      question: "¿En qué ciudad nació Lionel Messi?",
-      answer: "Rosario",
+      question: "¿Qué cantante le tiró indirectas a Piqué en un tema con Bizarrap?",
+      answer: "Shakira",
     },
     {
       value: 400,
-      question:
-        "¿Cómo se conoce al gol que Maradona hizo con la mano a Inglaterra en 1986?",
-      answer: "La Mano de Dios",
+      question: "¿A qué cantante le dicen 'el Rey del Pop'?",
+      answer: "Michael Jackson",
     },
     {
       value: 600,
-      question:
-        "¿En qué club argentino jugó Messi de chico antes de irse a España?",
-      answer: "Newell's Old Boys",
+      question: "¿Qué banda canta 'Bohemian Rhapsody'?",
+      answer: "Queen",
     },
     {
       value: 800,
-      question: "¿A qué club francés llegó Messi en 2021?",
-      answer: "Paris Saint-Germain (PSG)",
+      question: "¿Qué dúo español puso a bailar al mundo con 'Macarena'?",
+      answer: "Los del Río",
     },
     {
       value: 1000,
-      question: "¿Qué club argentino dirigía Maradona cuando falleció en 2020?",
-      answer: "Gimnasia y Esgrima La Plata",
+      question: "¿Qué cantante surcoreano la rompió con 'Gangnam Style'?",
+      answer: "PSY",
     },
   ],
-  "Rock Nacional": [
+  "Completá la Letra": [
     {
       value: 200,
-      question: "¿Qué banda canta 'De música ligera'?",
-      answer: "Soda Stereo",
+      question: "Cantito del Mundial 2022: 'Muchachos, ahora nos volvimos a…'",
+      answer: "Ilusionar",
     },
     {
       value: 400,
-      question: "¿Quién cantaba 'Rasguña las piedras' al frente de Sui Generis?",
-      answer: "Charly García",
+      question: "Luis Fonsi: 'Des-pa-cito, quiero respirar tu…'",
+      answer: "Cuello (despacito)",
     },
     {
       value: 600,
-      question:
-        "¿Qué banda liderada por el Indio Solari marcó los años 80 y 90 del rock argentino?",
-      answer: "Patricio Rey y sus Redonditos de Ricota",
+      question: "'Para bailar la bamba se necesita una poca de…'",
+      answer: "Gracia",
     },
     {
       value: 800,
-      question: "¿Qué banda lideró Luis Alberto Spinetta a fines de los 60?",
-      answer: "Almendra",
+      question: "Soda Stereo: 'De aquel amor de música ligera, nada nos libra, nada más…'",
+      answer: "Queda",
     },
     {
       value: 1000,
-      question:
-        "¿Qué banda formó Andrés Calamaro en España junto a Ariel Rot?",
-      answer: "Los Rodríguez",
+      question: "Rodrigo, 'La Mano de Dios': 'En una villa nació, fue deseo de…'",
+      answer: "Dios",
     },
   ],
-  "Tango y Folklore": [
+  "Fútbol para Todos": [
     {
       value: 200,
-      question: "¿Qué instrumento de fuelle es el alma del tango?",
-      answer: "El bandoneón",
+      question: "¿Qué número de camiseta hicieron famoso Maradona y Messi en la Selección?",
+      answer: "El 10",
     },
     {
       value: 400,
-      question:
-        "¿En qué barrio porteño está el Caminito, postal turística del tango?",
-      answer: "La Boca",
+      question: "Completá la frase de Messi en Qatar 2022: '¿Qué mirás…?'",
+      answer: "Bobo ('Andá pa' allá, bobo')",
     },
     {
       value: 600,
-      question:
-        "¿Qué tango de Gerardo Matos Rodríguez es el más famoso del mundo?",
-      answer: "La Cumparsita",
+      question: "¿Qué selección fue la primera en ganar cinco Mundiales?",
+      answer: "Brasil",
     },
     {
       value: 800,
-      question:
-        "¿En qué ciudad cordobesa se hace el festival de doma y folklore más famoso del país?",
-      answer: "Jesús María",
+      question: "¿Qué francés le pegó un cabezazo a Materazzi en la final del Mundial 2006?",
+      answer: "Zinedine Zidane",
     },
     {
       value: 1000,
-      question:
-        "¿Qué músico y poeta, autor de 'Luna tucumana' y 'Los ejes de mi carreta', es el máximo referente del folklore?",
-      answer: "Atahualpa Yupanqui",
+      question: "¿Qué delantero uruguayo mordió a Chiellini en el Mundial 2014?",
+      answer: "Luis Suárez",
     },
   ],
-  "Comida y Bebida": [
+  "Deportes Varios": [
     {
       value: 200,
-      question:
-        "¿Qué comida de masa rellena y horneada tiene versiones salteña y tucumana?",
-      answer: "La empanada",
+      question: "¿Qué deporte jugaba Michael Jordan en los Chicago Bulls?",
+      answer: "Básquet",
     },
     {
       value: 400,
-      question:
-        "¿Qué guiso espeso con maíz blanco se come tradicionalmente el 25 de Mayo?",
-      answer: "El locro",
+      question: "¿En qué juego hacés un 'strike' cuando tirás todos los pinos?",
+      answer: "Bowling (bolos)",
     },
     {
       value: 600,
-      question:
-        "¿Cómo se llama la milanesa cubierta con salsa de tomate, jamón y queso?",
-      answer: "Milanesa a la napolitana",
+      question: "¿De qué país es Usain Bolt, el hombre más rápido del mundo?",
+      answer: "Jamaica",
     },
     {
       value: 800,
-      question:
-        "¿Qué provincia produce la enorme mayoría de la yerba mate del país?",
-      answer: "Misiones",
+      question: "¿Sobre qué superficie se juega Roland Garros?",
+      answer: "Polvo de ladrillo (tierra batida)",
     },
     {
       value: 1000,
-      question:
-        "¿Cómo se llama el postre clásico de queso con dulce de membrillo?",
-      answer: "Postre vigilante (queso y dulce)",
+      question: "¿A qué boxeador le mordió la oreja Mike Tyson?",
+      answer: "Evander Holyfield",
     },
   ],
-  "Tele y Cine Argentino": [
+  "Comer y Tomar": [
     {
       value: 200,
-      question: "¿Qué conductor estuvo al frente de 'ShowMatch' durante años?",
-      answer: "Marcelo Tinelli",
+      question: "¿Con qué fruta se hace el vino?",
+      answer: "Uva",
     },
     {
       value: 400,
-      question:
-        "¿Qué película de Damián Szifrón, de 2014, está formada por seis historias?",
-      answer: "Relatos Salvajes",
+      question: "¿Cuál es el ingrediente principal del guacamole?",
+      answer: "La palta (aguacate)",
     },
     {
       value: 600,
-      question:
-        "¿Qué comedia de 1985 dirigida por Alejandro Doria es un clásico sobre una familia y una abuela desaparecida?",
-      answer: "Esperando la carroza",
+      question: "¿Qué es la lámina verde oscura que envuelve al sushi?",
+      answer: "Alga (nori)",
     },
     {
       value: 800,
-      question:
-        "¿Qué director argentino filmó 'El Hijo de la Novia' y 'El Secreto de sus Ojos'?",
-      answer: "Juan José Campanella",
+      question: "¿Con qué legumbre se hace el hummus?",
+      answer: "Garbanzos",
     },
     {
       value: 1000,
-      question:
-        "¿Qué telenovela juvenil de Cris Morena dio origen al grupo Erreway?",
-      answer: "Rebelde Way",
+      question: "¿Cuál es la especia más cara del mundo?",
+      answer: "El azafrán",
     },
   ],
-  "Famosos Argentinos": [
+  "Mundo Animal": [
     {
       value: 200,
-      question:
-        "¿Qué basquetbolista argentino ganó cuatro anillos de la NBA con los San Antonio Spurs?",
-      answer: "Emanuel 'Manu' Ginóbili",
+      question: "¿Cuál es el animal terrestre más rápido del mundo?",
+      answer: "El guepardo (chita)",
     },
     {
       value: 400,
-      question:
-        "¿Qué actriz y cantante argentina se hizo famosa protagonizando 'Violetta'?",
-      answer: "Tini Stoessel",
+      question: "¿Cuántas patas tiene una araña?",
+      answer: "8",
     },
     {
       value: 600,
-      question:
-        "¿Qué cocinero argentino es mundialmente conocido por cocinar con fuego y leña?",
-      answer: "Francis Mallmann",
+      question: "¿Cuál es el único mamífero que puede volar de verdad?",
+      answer: "El murciélago",
     },
     {
       value: 800,
-      question: "¿Qué historietista argentino creó a Mafalda?",
-      answer: "Quino (Joaquín Salvador Lavado)",
+      question: "¿Cuántos corazones tiene un pulpo?",
+      answer: "3",
     },
     {
       value: 1000,
-      question:
-        "¿Qué pianista y director de orquesta argentino condujo la Ópera Estatal de Berlín?",
-      answer: "Daniel Barenboim",
+      question: "¿Qué animal australiano hace caca en forma de cubo?",
+      answer: "El wombat",
     },
   ],
-  "Provincias y Ciudades": [
+  "Viajando por el Mundo": [
     {
       value: 200,
-      question: "¿En qué provincia está la ciudad de Mar del Plata?",
-      answer: "Buenos Aires",
+      question: "¿En qué ciudad italiana se pasea en góndola?",
+      answer: "Venecia",
     },
     {
       value: 400,
-      question: "¿Cuál es la capital de la provincia de Tucumán?",
-      answer: "San Miguel de Tucumán",
+      question: "¿En qué ciudad está el Cristo Redentor?",
+      answer: "Río de Janeiro",
     },
     {
       value: 600,
-      question:
-        "¿En qué provincia está el Cerro de los Siete Colores, en Purmamarca?",
-      answer: "Jujuy",
+      question: "¿Qué país tiene una hoja de arce en la bandera?",
+      answer: "Canadá",
     },
     {
       value: 800,
-      question: "¿Cuál es la provincia más pequeña de la Argentina?",
-      answer: "Tucumán",
+      question: "¿En qué país está Punta Cana?",
+      answer: "República Dominicana",
     },
     {
       value: 1000,
-      question: "¿Cuál es la capital de la provincia de Chubut?",
-      answer: "Rawson (no Trelew ni Comodoro)",
+      question: "¿Cuál es la capital de Australia? (Ojo, no es Sídney)",
+      answer: "Canberra",
     },
   ],
-  "Naturaleza Argentina": [
+  "Juegos e Internet": [
     {
       value: 200,
-      question:
-        "¿Qué ave corredora, parecida a un avestruz, vive en la Pampa y la Patagonia?",
-      answer: "El ñandú",
+      question: "¿Cómo se llama el hermano de Mario Bros?",
+      answer: "Luigi",
     },
     {
       value: 400,
-      question:
-        "¿Cuál es el roedor más grande del mundo, habitante de los humedales argentinos?",
-      answer: "El carpincho",
+      question: "¿En qué videojuego construís con bloques y te explotan los creepers?",
+      answer: "Minecraft",
     },
     {
       value: 600,
-      question: "¿En qué provincia están los Esteros del Iberá?",
-      answer: "Corrientes",
+      question: "En 'Among Us', ¿cómo se le dice al que mata a los demás?",
+      answer: "El impostor",
     },
     {
       value: 800,
-      question:
-        "¿En qué provincia está el Parque Nacional Talampaya, con sus paredones rojos?",
-      answer: "La Rioja",
+      question: "¿Qué quiere decir 'LOL' en un chat?",
+      answer: "Laughing out loud (me río a carcajadas)",
     },
     {
       value: 1000,
-      question:
-        "¿Qué parque de San Juan es conocido como el 'Valle de la Luna'?",
-      answer: "Ischigualasto",
+      question: "¿Cómo le dicen al protagonista de 'GTA San Andreas'?",
+      answer: "CJ (Carl Johnson)",
     },
   ],
-  "Tradiciones y Costumbres": [
+  "Farándula": [
     {
       value: 200,
-      question:
-        "¿Qué comida reúne a las familias los domingos alrededor de la parrilla?",
-      answer: "El asado",
+      question: "¿Cómo se llama la esposa de Lionel Messi?",
+      answer: "Antonela Roccuzzo",
     },
     {
       value: 400,
-      question:
-        "¿Qué juego de cartas se juega cantando 'envido' y 'quiero retruco'?",
-      answer: "El truco",
+      question: "¿Qué actor le pegó una cachetada a Chris Rock en los Oscar?",
+      answer: "Will Smith",
     },
     {
       value: 600,
-      question:
-        "¿Cómo se llama el pantalón amplio que usa el gaucho junto a las botas?",
-      answer: "La bombacha (de campo)",
+      question: "¿Qué diva argentina preguntó en su programa si un dinosaurio estaba vivo?",
+      answer: "Susana Giménez",
     },
     {
       value: 800,
-      question:
-        "¿Qué ciudad entrerriana es famosa por su carnaval con carrozas y comparsas?",
-      answer: "Gualeguaychú",
+      question: "¿Qué streamer español organiza 'La Velada del Año'?",
+      answer: "Ibai Llanos",
     },
     {
       value: 1000,
-      question:
-        "¿Qué celebración del norte andino agradece a la tierra cada 1 de agosto?",
-      answer: "El Día de la Pachamama",
+      question: "¿De qué banda salió Harry Styles?",
+      answer: "One Direction",
     },
   ],
-  "Ciencia y Premios Nobel": [
+  "Argentinadas": [
     {
       value: 200,
-      question:
-        "¿Cómo se llama el principal organismo científico del Estado argentino?",
-      answer: "El CONICET",
+      question: "¿Qué comida se come los 29 de cada mes?",
+      answer: "Ñoquis",
     },
     {
       value: 400,
-      question:
-        "¿Qué científico argentino ganó el Nobel de Medicina en 1947, el primero del país?",
-      answer: "Bernardo Houssay",
+      question: "¿Cuál es la carta más fuerte del truco?",
+      answer: "El ancho de espada",
     },
     {
       value: 600,
-      question:
-        "¿Qué empresa argentina de Bariloche construye satélites y reactores nucleares?",
-      answer: "INVAP",
+      question: "¿Cuál es el apellido de la familia de 'Casados con Hijos'?",
+      answer: "Argento",
     },
     {
       value: 800,
-      question:
-        "¿Qué argentino ganó el Nobel de Medicina en 1984 por los anticuerpos monoclonales?",
-      answer: "César Milstein",
+      question: "En 'Esperando la carroza', ¿cuántas empanadas les habían sobrado?",
+      answer: "Tres",
     },
     {
       value: 1000,
-      question:
-        "¿Cómo se llama la central nuclear argentina inaugurada en 1974, la primera de América Latina?",
-      answer: "Atucha I",
+      question: "¿Qué pájaro aparece en el billete de 1000 pesos con animales?",
+      answer: "El hornero",
     },
   ],
-  "Lunfardo y Dichos": [
+  "Completá el Refrán": [
     {
       value: 200,
-      question: "¿Qué significa 'guita'?",
-      answer: "Dinero, plata",
+      question: "'Más vale pájaro en mano que…'",
+      answer: "Cien volando",
     },
     {
       value: 400,
-      question: "¿Qué significa 'chamuyar'?",
-      answer: "Hablar para convencer o seducir",
+      question: "'A caballo regalado…'",
+      answer: "No se le miran los dientes",
     },
     {
       value: 600,
-      question: "¿Qué significa 'tener fiaca'?",
-      answer: "Tener pereza o desgano",
+      question: "'Camarón que se duerme…'",
+      answer: "Se lo lleva la corriente",
     },
     {
       value: 800,
-      question: "¿Qué significa 'bondi'?",
-      answer: "El colectivo (el bus)",
+      question: "'No por mucho madrugar…'",
+      answer: "Amanece más temprano",
     },
     {
       value: 1000,
-      question: "¿Qué significa que un empleado sea un 'ñoqui'?",
-      answer: "Que cobra un sueldo sin trabajar",
+      question: "'El que se quemó con leche…'",
+      answer: "Ve una vaca y llora",
     },
   ],
-  "Símbolos Patrios": [
+  "Marcas y Logos": [
     {
       value: 200,
-      question: "¿Qué día se celebra el Día de la Bandera?",
-      answer: "El 20 de junio",
+      question: "¿Qué marca tiene una manzana mordida como logo?",
+      answer: "Apple",
     },
     {
       value: 400,
-      question: "¿En qué ciudad está el Monumento Nacional a la Bandera?",
-      answer: "Rosario",
+      question: "¿Qué marca de ropa tiene un cocodrilo como logo?",
+      answer: "Lacoste",
     },
     {
       value: 600,
-      question: "¿Qué ramas rodean el óvalo del Escudo Nacional?",
-      answer: "Ramas de laurel",
+      question: "¿Cómo se llama el payaso de McDonald's?",
+      answer: "Ronald McDonald",
     },
     {
       value: 800,
-      question: "¿Cuántos rayos tiene el Sol de Mayo de la bandera?",
-      answer: "32 (16 rectos y 16 flamígeros)",
+      question: "¿Qué marca de autos tiene cuatro anillos en el logo?",
+      answer: "Audi",
     },
     {
       value: 1000,
-      question: "¿Qué día se celebra el Día de la Escarapela?",
-      answer: "El 18 de mayo",
+      question: "¿De qué país es la marca LEGO?",
+      answer: "Dinamarca",
+    },
+  ],
+  "Héroes y Villanos": [
+    {
+      value: 200,
+      question: "¿Qué bicho picó a Peter Parker para convertirlo en superhéroe?",
+      answer: "Una araña",
+    },
+    {
+      value: 400,
+      question: "¿Cómo se llama la ciudad de Batman?",
+      answer: "Ciudad Gótica (Gotham)",
+    },
+    {
+      value: 600,
+      question: "¿Qué piedra verde debilita a Superman?",
+      answer: "La kryptonita",
+    },
+    {
+      value: 800,
+      question: "¿De qué país ficticio es rey Pantera Negra?",
+      answer: "Wakanda",
+    },
+    {
+      value: 1000,
+      question: "¿De qué metal es el escudo del Capitán América?",
+      answer: "Vibranio",
+    },
+  ],
+  "Cuerpo Humano": [
+    {
+      value: 200,
+      question: "¿Qué parte del cuerpo te duele si tenés jaqueca?",
+      answer: "La cabeza",
+    },
+    {
+      value: 400,
+      question: "¿Con qué parte de la boca sentís los sabores?",
+      answer: "La lengua",
+    },
+    {
+      value: 600,
+      question: "¿Qué te sacan de urgencia si se inflama y podés vivir sin eso?",
+      answer: "El apéndice",
+    },
+    {
+      value: 800,
+      question: "¿Cuántos dientes tiene un adulto, contando las muelas de juicio?",
+      answer: "32",
+    },
+    {
+      value: 1000,
+      question: "¿Cuál es el órgano más grande del cuerpo?",
+      answer: "La piel",
+    },
+  ],
+  "Nostalgia 2000": [
+    {
+      value: 200,
+      question: "¿Qué jueguito clásico traían los Nokia, con un bicho que crecía al comer?",
+      answer: "La viborita (Snake)",
+    },
+    {
+      value: 400,
+      question: "¿Qué mascota virtual con forma de huevito había que alimentar?",
+      answer: "El Tamagotchi",
+    },
+    {
+      value: 600,
+      question: "En MSN Messenger, ¿cómo se llamaba lo que hacía temblar la ventana?",
+      answer: "El zumbido",
+    },
+    {
+      value: 800,
+      question: "¿En qué red social se subía una foto por día y te firmaban abajo?",
+      answer: "Fotolog",
+    },
+    {
+      value: 1000,
+      question: "Nombrá un programa que se usaba para bajar música gratis (y virus)",
+      answer: "Ares, eMule, Kazaa, LimeWire, Napster…",
+    },
+  ],
+  "Preguntas Tramposas": [
+    {
+      value: 200,
+      question: "¿Qué pesa más: un kilo de plumas o un kilo de plomo?",
+      answer: "Pesan lo mismo",
+    },
+    {
+      value: 400,
+      question: "¿Qué cosa se hace más grande cuanto más le sacás?",
+      answer: "Un pozo",
+    },
+    {
+      value: 600,
+      question: "Algunos meses tienen 31 días. ¿Cuántos tienen 28?",
+      answer: "Todos (los 12)",
+    },
+    {
+      value: 800,
+      question: "En una carrera pasás al que va segundo. ¿En qué puesto quedás?",
+      answer: "Segundo",
+    },
+    {
+      value: 1000,
+      question: "El papá de Ana tiene cinco hijas: Lala, Lele, Lili, Lolo y… ¿quién?",
+      answer: "Ana",
+    },
+  ],
+  "Historia sin Drama": [
+    {
+      value: 200,
+      question: "¿Con qué animal de madera engañaron los griegos a los troyanos?",
+      answer: "Un caballo",
+    },
+    {
+      value: 400,
+      question: "¿Quién fue el primer hombre en pisar la Luna?",
+      answer: "Neil Armstrong",
+    },
+    {
+      value: 600,
+      question: "¿Qué famoso muro cayó en 1989?",
+      answer: "El Muro de Berlín",
+    },
+    {
+      value: 800,
+      question: "¿Qué reina de Egipto tuvo romances con Julio César y Marco Antonio?",
+      answer: "Cleopatra",
+    },
+    {
+      value: 1000,
+      question: "¿Qué volcán tapó de ceniza a la ciudad de Pompeya?",
+      answer: "El Vesubio",
     },
   ],
 };
@@ -515,111 +607,129 @@ export const QUESTIONS = {
 // (Respuesta corta. No repetir preguntas del banco QUESTIONS.)
 // ═══════════════════════════════════════════════════════════════
 export const LIGHTNING_QUESTIONS = [
-  // — Geografía y provincias —
-  { question: "¿Cuál es la capital de la provincia de Entre Ríos?", answer: "Paraná" },
-  { question: "¿Cuál es la capital de la provincia de Misiones?", answer: "Posadas" },
-  { question: "¿Cuál es la capital de la provincia de Santa Cruz?", answer: "Río Gallegos" },
-  { question: "¿Cuál es la capital de la provincia de La Pampa?", answer: "Santa Rosa" },
-  { question: "¿En qué provincia está la ciudad de Ushuaia?", answer: "Tierra del Fuego" },
-  { question: "¿En qué provincia está El Calafate?", answer: "Santa Cruz" },
-  { question: "¿Cuál es la provincia más poblada de la Argentina?", answer: "Buenos Aires" },
-  { question: "¿Qué provincia es famosa por el vino Malbec?", answer: "Mendoza" },
-  { question: "¿Qué ciudad de la costa bonaerense es 'La Feliz'?", answer: "Mar del Plata" },
+  // — Cine y series —
+  { question: "¿Cómo se llama el mago con una cicatriz en forma de rayo?", answer: "Harry Potter" },
+  { question: "¿Cómo se llama el papá de Luke Skywalker?", answer: "Darth Vader (Anakin)" },
+  { question: "¿Qué animal es King Kong?", answer: "Un gorila" },
+  { question: "¿De qué color es Shrek?", answer: "Verde" },
+  { question: "¿Quién es el mejor amigo de Shrek?", answer: "Burro" },
+  { question: "¿Qué actor hace de Terminator?", answer: "Arnold Schwarzenegger" },
+  { question: "¿Qué actor hace de Rocky?", answer: "Sylvester Stallone" },
+  { question: "¿Cómo se llama el novio de Barbie?", answer: "Ken" },
+  { question: "¿Cómo se llama la hija rara de los Addams?", answer: "Merlina (Wednesday)" },
+  { question: "¿Qué nene de la tele mexicana se mete en un barril?", answer: "El Chavo del 8" },
 
-  // — Historia y próceres —
-  { question: "¿Qué presidente renunció en diciembre de 2001?", answer: "Fernando de la Rúa" },
-  { question: "¿Contra qué país fue la Guerra de Malvinas?", answer: "El Reino Unido" },
-  { question: "¿Qué se conmemora el 24 de marzo?", answer: "El Día de la Memoria (golpe de 1976)" },
-  { question: "¿Qué se conmemora el 2 de abril?", answer: "Los veteranos y caídos en Malvinas" },
-  { question: "¿Qué ley de 1912 estableció el voto secreto y obligatorio?", answer: "La Ley Sáenz Peña" },
-  { question: "¿Cómo se llama la casa de gobierno argentina?", answer: "La Casa Rosada" },
-  { question: "¿Qué presidente fue llamado 'el primer trabajador'?", answer: "Juan Domingo Perón" },
-  { question: "¿Qué caudillo riojano fue apodado 'el Tigre de los Llanos'?", answer: "Facundo Quiroga" },
+  // — Dibujitos y juegos —
+  { question: "¿Qué animal es Bugs Bunny?", answer: "Un conejo" },
+  { question: "¿Cómo se llama el gato que persigue a Jerry?", answer: "Tom" },
+  { question: "¿Cómo se llama el bebé de los Simpson?", answer: "Maggie" },
+  { question: "¿Qué clase de pájaro es el Pájaro Loco?", answer: "Un pájaro carpintero" },
+  { question: "¿Qué Pokémon es amarillo y tira rayos?", answer: "Pikachu" },
+  { question: "¿De qué color son los Pitufos?", answer: "Azules" },
+  { question: "¿Cómo se llama el perro de Mickey?", answer: "Pluto" },
+  { question: "¿Qué come Popeye para tener fuerza?", answer: "Espinaca" },
+  { question: "¿De qué color es Sonic?", answer: "Azul" },
 
-  // — Fútbol —
-  { question: "¿Qué club es 'La Academia'?", answer: "Racing Club" },
-  { question: "¿Qué club es 'El Rojo'?", answer: "Independiente" },
-  { question: "¿Qué club es 'El Bicho'?", answer: "Argentinos Juniors" },
-  { question: "¿Qué club rosarino es 'Canalla'?", answer: "Rosario Central" },
-  { question: "¿Cómo se llama el estadio de River Plate?", answer: "El Monumental" },
-  { question: "¿En qué país se jugó el Mundial 2022?", answer: "Qatar" },
+  // — Música y famosos —
+  { question: "¿De qué país es Bad Bunny?", answer: "Puerto Rico" },
+  { question: "¿De qué país eran los Beatles?", answer: "Inglaterra" },
+  { question: "¿Qué cantante hizo 'Gasolina'?", answer: "Daddy Yankee" },
+  { question: "¿Quién canta 'La Camisa Negra'?", answer: "Juanes" },
+  { question: "¿Cómo se llama la expareja de Shakira, exdefensor del Barcelona?", answer: "Gerard Piqué" },
+  { question: "¿Cuántas cuerdas tiene una guitarra común?", answer: "6" },
+  { question: "¿Qué ritmo hizo famoso a Rodrigo 'el Potro'?", answer: "El cuarteto" },
+  { question: "¿Qué conductora argentina es famosa por sus almuerzos en la tele?", answer: "Mirtha Legrand" },
+
+  // — Comida —
+  { question: "¿De qué país es la pizza?", answer: "Italia" },
+  { question: "¿De qué país son los tacos?", answer: "México" },
+  { question: "¿Qué fruta seca es una pasa?", answer: "Una uva" },
+  { question: "¿Con qué se hacen las papas fritas? ¡Rápido!", answer: "Con papas" },
+  { question: "¿Qué gaseosa se mezcla con el fernet?", answer: "Coca (cola)" },
+  { question: "¿Qué hay dentro de un alfajor clásico?", answer: "Dulce de leche" },
+  { question: "¿De qué animal sale el jamón?", answer: "Del cerdo" },
+  { question: "¿Qué insecto hace la miel?", answer: "La abeja" },
+
+  // — Animales —
+  { question: "¿Cuál es el animal más alto del mundo?", answer: "La jirafa" },
+  { question: "¿Cuál es el animal más grande del mundo?", answer: "La ballena azul" },
+  { question: "¿Qué animal es famoso por cambiar de color?", answer: "El camaleón" },
+  { question: "¿Qué comen los pandas?", answer: "Bambú" },
+  { question: "¿Cómo se llama la cría de la vaca?", answer: "Ternero" },
+  { question: "¿Qué animal tiene trompa?", answer: "El elefante" },
+  { question: "¿Qué animal lleva a su cría en una bolsa y salta?", answer: "El canguro" },
+
+  // — Mundo —
+  { question: "¿En qué ciudad está la Torre Eiffel?", answer: "París" },
+  { question: "¿En qué país está Machu Picchu?", answer: "Perú" },
+  { question: "¿En qué país están las pirámides de Guiza?", answer: "Egipto" },
+  { question: "¿En qué ciudad está la Estatua de la Libertad?", answer: "Nueva York" },
+  { question: "¿Qué país tiene forma de bota?", answer: "Italia" },
+  { question: "¿Cuál es el planeta más grande del sistema solar?", answer: "Júpiter" },
+  { question: "¿Cuál es el océano más grande?", answer: "El Pacífico" },
+  { question: "¿Qué idioma se habla en Brasil?", answer: "Portugués" },
+  { question: "¿Cuál es la capital de Uruguay?", answer: "Montevideo" },
+
+  // — Fútbol y deportes —
+  { question: "¿Cuántos jugadores por equipo hay en una cancha de fútbol 11?", answer: "11" },
   { question: "¿A qué selección le ganó Argentina la final de Qatar 2022?", answer: "Francia" },
-  { question: "¿Quién fue el DT campeón del mundo en 1978?", answer: "César Luis Menotti" },
-  { question: "¿Quién fue el DT campeón del mundo en 1986?", answer: "Carlos Salvador Bilardo" },
-  { question: "¿Qué arquero fue elegido el mejor del Mundial 2022?", answer: "Emiliano 'Dibu' Martínez" },
+  { question: "¿Cómo le dicen al arquero Emiliano Martínez?", answer: "Dibu" },
+  { question: "¿Cómo se llama el estadio de Boca?", answer: "La Bombonera" },
+  { question: "¿De qué país es Cristiano Ronaldo?", answer: "Portugal" },
+  { question: "¿Qué deporte juega Rafa Nadal?", answer: "Tenis" },
+  { question: "¿Cuántos anillos tiene el logo de los Juegos Olímpicos?", answer: "5" },
 
-  // — Comida y bebida —
-  { question: "¿Cómo se llaman las masas dulces del desayuno argentino?", answer: "Las facturas" },
-  { question: "¿Cómo se llama el chorizo servido dentro de un pan?", answer: "El choripán" },
-  { question: "¿Cómo se le dice a quien sirve el mate en la ronda?", answer: "El cebador" },
-  { question: "¿Qué salsa de perejil, ajo y ají acompaña al asado?", answer: "El chimichurri" },
-  { question: "¿Qué bebida amarga italiana se popularizó en Córdoba con gaseosa?", answer: "El fernet" },
-
-  // — Música —
-  { question: "¿Qué género musical es típico de Córdoba?", answer: "El cuarteto" },
-  { question: "¿Quién es 'La Mona' del cuarteto?", answer: "Carlos 'La Mona' Jiménez" },
-  { question: "¿Qué banda canta 'Mil horas'?", answer: "Los Abuelos de la Nada" },
-  { question: "¿Quién canta 'Yo vengo a ofrecer mi corazón'?", answer: "Fito Páez" },
-  { question: "¿Qué banda canta 'La Argentinidad al Palo'?", answer: "Bersuit Vergarabat" },
-  { question: "¿Qué instrumento toca principalmente Charly García?", answer: "El piano (teclados)" },
-  { question: "¿Quiénes compusieron 'Alfonsina y el mar'?", answer: "Ariel Ramírez y Félix Luna" },
-
-  // — Tele, cine y famosos —
+  // — Un poco de todo —
+  { question: "¿Qué color sale si mezclás azul y amarillo?", answer: "Verde" },
+  { question: "¿Cuántos colores se dice que tiene el arcoíris?", answer: "7" },
+  { question: "¿Cuántos lados tiene un hexágono?", answer: "6" },
+  { question: "¿Cómo se llamaba antes la red social X?", answer: "Twitter" },
   { question: "¿Qué personaje de Quino odia la sopa?", answer: "Mafalda" },
-  { question: "¿Qué historieta de Dante Quinterno tiene un indio tehuelche millonario?", answer: "Patoruzú" },
-  { question: "¿Qué actor protagonizó 'Nueve Reinas'?", answer: "Ricardo Darín" },
-  { question: "¿Qué conductora de almuerzos es apodada 'La Chiqui'?", answer: "Mirtha Legrand" },
-  { question: "¿Cómo se llama la selección argentina de rugby?", answer: "Los Pumas" },
-  { question: "¿Cómo se llama la selección argentina de hockey femenino?", answer: "Las Leonas" },
-
-  // — Naturaleza y símbolos —
-  { question: "¿Qué ballena visita Puerto Madryn cada año?", answer: "La ballena franca austral" },
-  { question: "¿Qué pingüino anida en Punta Tombo?", answer: "El pingüino de Magallanes" },
-  { question: "¿Qué planta gigante de la Pampa da sombra y no es un árbol?", answer: "El ombú" },
-  { question: "¿De qué colores es la escarapela argentina?", answer: "Celeste y blanca" },
-  { question: "¿Qué día se celebra la Independencia argentina?", answer: "El 9 de julio" },
-
-  // — Lunfardo —
-  { question: "¿Qué significa 'mango'?", answer: "Un peso (dinero)" },
-  { question: "¿Qué significa 'chabón'?", answer: "Tipo, muchacho" },
-  { question: "¿Qué significa 'pilcha'?", answer: "La ropa" },
-  { question: "¿Qué significa 'birra'?", answer: "Cerveza" },
-  { question: "¿Qué significa 'trucho'?", answer: "Falso, de mala calidad" },
+  { question: "¿Qué significa 'WC' en un cartel?", answer: "Baño (water closet)" },
+  { question: "¿Cuántas cartas se reparten a cada jugador en el truco?", answer: "3" },
+  { question: "¿Qué pierde Cenicienta a la medianoche?", answer: "Un zapatito de cristal" },
+  { question: "¿Qué le crece a Pinocho cuando miente?", answer: "La nariz" },
+  { question: "¿Qué país le regaló la Estatua de la Libertad a Estados Unidos?", answer: "Francia" },
 ];
 
 // ═══════════════════════════════════════════════════════════════
 // 🎯 PREGUNTAS DE ESTIMACIÓN — respuestas numéricas (clásico)
 // ═══════════════════════════════════════════════════════════════
 export const ESTIMATION_QUESTIONS = [
-  // — Historia —
-  { question: "¿En qué año fundó Juan de Garay la ciudad de Buenos Aires?", answer: 1580 },
-  { question: "¿En qué año se sancionó la Constitución Nacional?", answer: 1853 },
-  { question: "¿En qué año se aprobó la Ley Sáenz Peña del voto secreto?", answer: 1912 },
-  { question: "¿En qué año asumió Perón su primera presidencia?", answer: 1946 },
-  { question: "¿En qué año murió Eva Perón?", answer: 1952 },
-  { question: "¿En qué año fue el Cordobazo?", answer: 1969 },
-  { question: "¿En qué año empezó la última dictadura militar?", answer: 1976 },
-  { question: "¿Cuántos años duró la última dictadura militar?", answer: 7 },
-  { question: "¿En qué año fue la Guerra de Malvinas?", answer: 1982 },
+  // — Cine, tele y música —
+  { question: "¿Cuántas temporadas tiene 'Friends'?", answer: 10 },
+  { question: "¿Cuántas películas tiene la saga principal de Harry Potter?", answer: 8 },
+  { question: "¿En qué año se estrenó la película 'Titanic'?", answer: 1997 },
+  { question: "¿En qué año se estrenó la primera 'Toy Story'?", answer: 1995 },
+  { question: "¿En qué año salió 'Despacito'?", answer: 2017 },
+  { question: "¿En qué año nació Shakira?", answer: 1977 },
+  { question: "¿En qué año nació Mirtha Legrand?", answer: 1927 },
+  { question: "¿En qué año empezó el primer 'Gran Hermano' de Argentina?", answer: 2001 },
+
+  // — Tecnología y juegos —
+  { question: "¿En qué año salió a la venta el primer iPhone?", answer: 2007 },
+  { question: "¿En qué año se creó YouTube?", answer: 2005 },
+  { question: "¿Cuántos Pokémon había en la primera generación?", answer: 151 },
+  { question: "¿Cuántas casillas tiene un tablero de ajedrez?", answer: 64 },
+  { question: "¿Cuántas cartas tiene un mazo de póker, sin comodines?", answer: 52 },
+  { question: "¿Cuántas teclas tiene un piano?", answer: 88 },
+
+  // — Animales y cuerpo —
+  { question: "¿Cuántos huesos tiene un adulto?", answer: 206 },
+  { question: "¿Cuántos meses dura, más o menos, el embarazo de una elefanta?", answer: 22 },
+  { question: "¿Cuántas horas por día duerme, más o menos, un koala?", answer: 20 },
+  { question: "¿Cuántos huesos tiene el cuello de una jirafa?", answer: 7 },
+  { question: "¿Hace cuántos millones de años se extinguieron los dinosaurios?", answer: 66 },
+
+  // — Lugares y récords —
+  { question: "¿Cuántos metros mide el Obelisco de Buenos Aires?", answer: 67 },
+  { question: "¿Cuántos metros mide el edificio más alto del mundo, el Burj Khalifa?", answer: 828 },
+  { question: "¿Cuántos metros de altura tiene el Everest?", answer: 8849 },
+  { question: "¿Cuántos kilómetros hay, más o menos, entre Buenos Aires y Mar del Plata por ruta?", answer: 400 },
+  { question: "¿En qué año se hundió el Titanic?", answer: 1912 },
 
   // — Fútbol —
-  { question: "¿Cuántos Mundiales ganó la Selección Argentina?", answer: 3 },
   { question: "¿Cuántos goles hizo Messi en el Mundial de Qatar 2022?", answer: 7 },
-  { question: "¿En qué año Argentina perdió la final del Mundial ante Alemania en Brasil?", answer: 2014 },
-  { question: "¿En qué año Argentina le ganó la Finalissima a Italia?", answer: 2022 },
   { question: "¿En qué año nació Diego Maradona?", answer: 1960 },
-  { question: "¿En qué año debutó Messi en la Selección mayor?", answer: 2005 },
-  { question: "¿En qué año se fundó Racing Club?", answer: 1903 },
-
-  // — Geografía y datos —
-  { question: "¿Cuántos habitantes tiene la Argentina, en millones (censo 2022)?", answer: 46 },
-  { question: "¿Cuántos kilómetros mide la Argentina de norte a sur (aprox)?", answer: 3700 },
-  { question: "¿Cuántos metros mide el Obelisco de Buenos Aires?", answer: 67 },
-  { question: "¿Cuántas líneas de subte tiene la ciudad de Buenos Aires?", answer: 6 },
-  { question: "¿En qué año se inauguró el Obelisco?", answer: 1936 },
-  { question: "¿En qué año se inauguró el subte de Buenos Aires?", answer: 1913 },
-
-  // — Cultura y ciencia —
-  { question: "¿Cuántos Premios Nobel de ciencias ganó la Argentina?", answer: 3 },
-  { question: "¿En qué año se hizo la primera edición del Festival de Cosquín?", answer: 1961 },
+  { question: "¿Cuántos años tenía Messi cuando ganó el Mundial de Qatar?", answer: 35 },
 ];

@@ -317,6 +317,10 @@ const QUESTIONS = {
 - Solo se guarda el `answer` para mostrarlo cuando el respondedor hace clic en "Mostrar respuesta"
 - El host evalúa si la respuesta es correcta basándose en el `answer` visible para todos tras revelar
 
+### Tono de las preguntas
+
+Es un juego entre amigos: **cultura general entretenida**, no examen. El banco activo es `js/preguntas.classic.js` (cine, series, música, memes, comida, animales, nostalgia, refranes, preguntas tramposas…). Evitar fechas, próceres y datos de manual; 200 la sabe cualquiera y 1000 hace pensar, pero sigue siendo algo conocido.
+
 ### Público objetivo
 
 España y Argentina. Las preguntas deben mencionar: La Liga y Liga Argentina, selecciones nacionales, artistas en español (reggaeton, flamenco, rock argentino), historia de ambos países, figuras del streaming en español (Ibai Llanos, etc.).
