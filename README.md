@@ -113,7 +113,7 @@ Qué **no** hacen: no impiden que un jugador con el código de la sala se cambie
 El juego trae dos temáticas que conviven y se alternan con **un solo flag**:
 
 - `"mundial"` — temática mundialista (fútbol / Copa del Mundo), paleta **celeste y blanco**.
-- `"classic"` — temática original (paleta violeta/dorado, banco de preguntas argentino).
+- `"classic"` — temática original (paleta violeta/dorado, banco de cultura general para jugar entre amigos).
 
 Para cambiar de una a otra, editá una sola línea en **`js/theme.config.js`**:
 
@@ -122,7 +122,7 @@ export const ACTIVE_THEME = "mundial"; // "mundial" | "classic"
 ```
 
 > **Rollback post-Mundial:** poné `"classic"` y listo — vuelven los colores y las preguntas
-> originales. La temática clásica queda preservada intacta en `js/preguntas.classic.js`.
+> de cultura general, que viven en `js/preguntas.classic.js`.
 
 El flag controla:
 - **Colores** (`styles.css`, bloque `[data-theme="mundial"]`, aplicado por `js/main.js`).

@@ -122,6 +122,18 @@ describe("LIGHTNING_QUESTIONS bank", () => {
   });
 });
 
+// ── Sin repetidas entre bancos ────────────────────────────────
+describe("duplicates", () => {
+  it("no question appears twice across QUESTIONS, LIGHTNING and ESTIMATION", () => {
+    const all = [
+      ...CATEGORY_POOL.flatMap(cat => QUESTIONS[cat]),
+      ...LIGHTNING_QUESTIONS,
+      ...ESTIMATION_QUESTIONS,
+    ].map(q => q.question);
+    expect(all.filter((q, i) => all.indexOf(q) !== i)).toEqual([]);
+  });
+});
+
 // ── ESTIMATION_QUESTIONS bank ─────────────────────────────────
 describe("ESTIMATION_QUESTIONS bank", () => {
   it("is an array with at least 5 questions", () => {
